@@ -1,2 +1,3 @@
+The NAND flash chip is a modular design. There is a mandatory section in which you want to define the basic parameters of the chip, such as ...
 
-Welcome to the Wiki wiki!
+These parameters are defined in the ChipAssembly class constructor. This is enough to mount the chip to the programmer. In this step, in the programmer window we get a fully formed structure of chips (CE, blocks, pages). However, we will not be able to perform any operations on these items.
