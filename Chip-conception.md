@@ -13,7 +13,8 @@ To create a new or edit an existing one, you only need to edit the dll of the ch
  More details will be described
 <a href="https://github.com/JuliProg/Wiki/wiki/How-create-new-chip"> here </a>
  
-NAND Flash Chip (in the context of the JuliProg programmer) is a modular design that consists of required and optional sections.   
+NAND Flash Chip (in the context of the JuliProg programmer) is a modular design that consists of required and optional sections. 
+![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Chip.png)  
 
 To quickly create a new chip, just describe the Required section and add basic operations with the chip (Read, Block Erase, Page Program, Reset). This will be the basic version of the chip that can be fully tested and used. Anyone can supplement this chip with registers, additional memory areas, additional operations, and more.
 Thus releasing a new version of the chip
