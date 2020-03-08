@@ -29,8 +29,8 @@ JuliProg has a set of interfaces (connectors) with which you can connect a chip,
 
 ![JuliProg conception](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/JuliProg_Concept.png)
 
-Interfaces description can be viewed here.
+Interfaces description can be viewed [here](https://github.com/JuliProg/Software/wiki/%D0%A1onnectors).
 
-The software allows you to work with individual blocks and pages. That is, for example, you can read a separate page, or delete a separate block, etc.
+The software allows you to work with individual blocks and pages. That is, for example, you can Read a separate page, or Erase a separate block, etc.
 And also work with additional memory areas and registers (if added to the chip structure).
 
