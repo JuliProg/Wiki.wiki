@@ -21,14 +21,20 @@ Thus releasing a new version of the chip
 
 # Required section
 This section defines the main parameters of the chip, such as
-<ol>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-</ol> 
+
+|Parameter|Value|Description|
+|--------|-----|-----------|
+|devManuf | "SAMSUNG" |chip manufacturer |
+|name |"K9F1G08U0D" |chip name |
+|width |Organization.x8 or x16 |chip width - 8 bit or 16 bit |
+|bytesPP |0x0800 |page size - 2048 byte (2Kb) (for example) |
+|spareBytesPP |0x40 |size Spare Area - 64 byte (for example) |
+|pagesPB |0x40 |the number of pages per block - 64  (for example) |
+|bloksPLUN |0x0400 |number of blocks in CE - 1024 (for example) |
+|LUNs |0x01 |the amount of CE in the chip (for example) |
+|colAdrCycles |0x02 |cycles for column addressing (for example) |
+|rowAdrCycles |0x03 |cycles for row addressing  (for example) |
+
 These parameters are defined in the ChipAssembly class constructor. This is enough to mount the chip to the programmer. In this step, in the programmer window we get a fully formed structure of chips (CE, blocks, pages). However, we will not be able to perform any operations on these items.
 
 # Optional section
