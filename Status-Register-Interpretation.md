@@ -14,7 +14,7 @@ SR_Interpreted.dll define
 
                 Operations("ReadStatus_70h").    
 
-#             ****Interpretation("SR_Interpreted")****.  
+##             ****Interpretation("SR_Interpreted")****.  
 
                 UseAsStatusRegister();
 
