@@ -4,7 +4,7 @@ SR_Interpreted.dll define
 
 ***
 
-****Use :****
+****Usage :****
 
        myChip.registers.Add(
    
