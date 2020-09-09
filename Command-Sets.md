@@ -4,6 +4,7 @@ Implementing the Reset command (1st Set is FFh )
 ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Reset_FFh.jpg)
 
 1st Cycle - FFh
+
 -------------------------------------------
 # Read_00h_30h.dll
  Implementing the Read command (1st Set is 00h , 2nd Set is 30h )
