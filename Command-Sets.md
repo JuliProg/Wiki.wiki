@@ -26,7 +26,7 @@ Block Erase command (1st Set is 60h , 2nd Set is D0h)
 
 ------------------------------------------
 # PageProgram_80h_10h.dll
-Page Program command
+Page Program command (1st Set is 80h , 2nd Set is 10h)
 
 ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/PageProgram_80h_10h.jpg)
 
