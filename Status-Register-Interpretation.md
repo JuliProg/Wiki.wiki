@@ -1,6 +1,6 @@
-SR_Interpreted.dll define 
+SR_Interpreted.dll implements this table
 
-![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Chip.png)  
+![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/SR_InterpretedTable.jpg)  
 
 ***
 
