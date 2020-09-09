@@ -1,5 +1,5 @@
 # Read_00h_30h.dll
- Implementing the Read Command (1st Set is 00h , 2nd Set is 30h )
+ Implementing the Read command (1st Set is 00h , 2nd Set is 30h )
 
 ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Read_00h_30h.jpg)
 
@@ -8,7 +8,7 @@
 
 -------------------------------------
 # Read_00h.dll
- Implementing the Read Command (1st Set is 00h )
+ Implementing the Read command (1st Set is 00h )
 
 ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Read_00h.jpg)
 
@@ -16,4 +16,12 @@
  Used for example in HY27US08281A (https://github.com/JuliProg/HY27US08281A)
 
 ---------------------------------------
+# Erase_60h_D0h.dll
+Block Erase command (1st Set is 60h , 2nd Set is D0h)
 
+![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Erase_60h_D0h.jpg)
+
+ 1st Cycle - 60h <br>
+ 2nd Cycle - D0h
+
+------------------------------------------
