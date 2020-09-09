@@ -1,7 +1,7 @@
 # ReadStatus_70h.dll
 Command Read Status
 
-Implementing the Read Status command.
+Implementing the Read Status command  (1st Set is 70h).
 
 ![](https://github.com/JuliProg/Wiki/blob/c91072fd80754926619c9412c69836b070301289/img/ReadStatus70H_timing.png)
 
