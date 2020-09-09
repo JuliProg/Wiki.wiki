@@ -15,7 +15,7 @@ The ***SR_Interpreted.dll*** module, which implements the following table, is cu
 
                 Operations("ReadStatus_70h").    
 
-##             ****Interpretation("SR_Interpreted")****.         //rgberf 
+##             ****Interpretation("SR_Interpreted")****.         *//specify the module name*
 
                 UseAsStatusRegister();
 
