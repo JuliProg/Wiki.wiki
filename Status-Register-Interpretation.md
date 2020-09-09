@@ -7,15 +7,16 @@ The ***SR_Interpreted.dll*** module, which implements the following table, is cu
 
 ****Usage :****
 
+
        myChip.registers.Add(
-   
-               "Status Register").
+
+                "Status Register").
   
                 Size(1).  
 
                 Operations("ReadStatus_70h").    
 
-                ** Interpretation("SR_Interpreted").         // !!! specify the module name **
+                Interpretation("SR_Interpreted").         // !!! pass the module name to the Interpretation  method of register
 
                 UseAsStatusRegister();
 
