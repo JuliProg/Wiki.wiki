@@ -1,6 +1,6 @@
 SR_Interpreted.dll define 
 
-[Table 4] Status Register Definition
+![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/Chip.png)  
 
 ***
 
