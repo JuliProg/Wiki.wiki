@@ -12,7 +12,7 @@ operation is completed successfully . In order to test Erase and Programm operat
                 Operations("ReadStatus_70h").      // Add operations to work with this register (You can add multiple operations) from 
                                                    // https://github.com/JuliProg/Wiki/wiki/Status-Register-operations
 
-                Interpretation("SR_Interpreted").  // Select an interpretation module from
+                Interpretation("SR_Interpreted").  // Add an interpretation module from
                                                    // https://github.com/JuliProg/Wiki/wiki/Status-Register-Interpretation
 
                 UseAsStatusRegister();             // If this status register will be used to check Program and Erase operations, specify this
