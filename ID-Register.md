@@ -12,6 +12,10 @@ To implement this approach, you need to add an ID-register to the chip.
                 Operations("ReadId_90h").          // Add operations to work with this register (You can add multiple operations) from 
                                                    // https://github.com/JuliProg/Wiki/wiki/ID-Register-operations
 
-                Interpretation("ID_interpreting"). // Add an interpretation module from
+                Interpretation(ID_interpreting).   // From here 
+                                                   // !!!Notice how the interpreter of this register is added (specify the delegate who implements this 
+                                                   // interpretation) without " ".
                                                    // https://github.com/JuliProg/Wiki/wiki/ID-Register-Interpretation
+
+
 
