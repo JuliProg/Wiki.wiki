@@ -18,4 +18,5 @@ To implement this approach, you need to add an ID-register to the chip.
                                                    // https://github.com/JuliProg/Wiki/wiki/ID-Register-Interpretation
 
 
-
+------------------------------------------------
+![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/ID_Register.png)
