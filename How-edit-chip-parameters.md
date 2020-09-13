@@ -4,4 +4,4 @@ The classic [GitHub flow](https://guides.github.com/introduction/flow/) is used 
   - Create a fork from the repository you want to edit
 
    ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/ForkRepo.jpg)
-- 2 steps.
+- 2 step.
