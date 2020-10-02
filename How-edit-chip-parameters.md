@@ -14,4 +14,4 @@ Commit changes to your fork .On the Actions tab in the your fork, make sure the 
    ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/workflow_ChipUpdate_OK.jpg)
   
 - 4 step.
-  - If all went well, set Pull Request
+  - If all went well, set Pull Request to base repo
