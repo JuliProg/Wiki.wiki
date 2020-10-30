@@ -1,6 +1,6 @@
 ## ReadUniqueId_EDh.dll
 
-Command Read ID
+Command Read Unique ID
 
 Implementing the Read UniqueId command (1st Set is EDh).
 
