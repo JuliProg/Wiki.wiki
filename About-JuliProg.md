@@ -6,6 +6,7 @@ Work is currently underway to prepare for the first release. All interested can 
 The JuliProg hardware is based on the Cypress CY7C68013A chip. The prototype uses the CY7C68013A EZ-USB FX2LP development board 
 
 ![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/CY7C68013A%20EZ-USB%20FX2LP.png).
+![](https://raw.githubusercontent.com/JuliProg/Wiki/master/img/juliprog_assembly.png)
 
 There is a Common NAND Flash Interface firmware developed for this board.
 
